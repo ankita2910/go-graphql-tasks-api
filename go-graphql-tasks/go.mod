@@ -1,0 +1,20 @@
+module go-graphql-tasks
+
+go 1.26.1
+
+require (
+	github.com/99designs/gqlgen v0.17.89
+	github.com/google/uuid v1.6.0
+	github.com/vektah/gqlparser/v2 v2.5.32
+)
+
+require (
+	github.com/agnivade/levenshtein v1.2.1 // indirect
+	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
+	github.com/gorilla/websocket v1.5.0 // indirect
+	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
+	github.com/sosodev/duration v1.4.0 // indirect
+	go.uber.org/multierr v1.10.0 // indirect
+	go.uber.org/zap v1.27.1 // indirect
+	golang.org/x/sync v0.20.0 // indirect
+)
