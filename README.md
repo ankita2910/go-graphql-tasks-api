@@ -2,9 +2,7 @@
 
 ## 1. Project Goal
 
-The goal of this project was to build a **production‑style backend service** using **Go** and **GraphQL**, following real industry backend architecture rather than a tutorial‑level implementation.
-
-Instead of placing all logic in one file, the system was designed using **layered architecture**, enabling scalability, maintainability, and testability.
+The goal of this project was to build a **production‑style backend service** using **Go** and **GraphQL**, following real industry backend architecture 
 
 ---
 
@@ -230,8 +228,6 @@ Concepts involved:
 * JSON handling
 * Server lifecycle
 
-This mirrors how microservices are built in Go companies.
-
 ---
 
 ## 13. Logging System
@@ -314,8 +310,6 @@ Compared to beginner projects, this implementation:
 * Separates transport from business logic
 * Follows Go backend conventions
 
-This resembles real backend services used in modern companies.
-
 ---
 
 ## 18. Possible Future Improvements
@@ -356,5 +350,3 @@ Layered Architecture
    ↓
 Production‑Ready Backend
 ```
-
-The focus was not just making the server work, but understanding **how real backend systems are structured and why those decisions matter**.
